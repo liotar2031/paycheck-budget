@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paycheck-budget.craftplanner.workers.dev/sitemap.xml
